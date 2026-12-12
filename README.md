@@ -1,4 +1,3 @@
-<!DOCTYPE html>
 <html lang="tr">
 <head>
   <meta charset="UTF-8" />
@@ -345,7 +344,7 @@
 
   <script src="https://cdn.sheetjs.com/xlsx-0.20.1/package/dist/xlsx.full.min.js"></script>
   <script>
-    const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbwWZrISgi4pjFi_bcO5RWvptoAMROm-sCn-UgLYRKGg8O-QdqF91mZNOjdWeFDJrLN6bQ/exec";
+    const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbwHVEnecxNhMwdlRQaua1MvRucBb-SEXqIovx-KYjafJUEx2Vp1X-9o4Qfj_KIpKqqLIQ/exec";
     let activePassHash = "Mzk0Mzkz";
 
     const DEFAULT_TANIMLAR = {
